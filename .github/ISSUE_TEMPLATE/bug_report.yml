@@ -1,0 +1,31 @@
+name: Bug report
+description: Report a reproducible behavior using a shareable fixture.
+title: "[Bug] "
+body:
+  - type: input
+    id: environment
+    attributes:
+      label: Environment
+      description: OS, Python, Node if used, browser, and project version.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: Use demo_fixture.png when possible. Include the selected tool and button sequence.
+    validations:
+      required: true
+  - type: textarea
+    id: behavior
+    attributes:
+      label: Expected and observed behavior
+    validations:
+      required: true
+  - type: checkboxes
+    id: privacy
+    attributes:
+      label: Sharing check
+      options:
+        - label: This report contains no private artwork, raw sessions, credentials, or personal paths.
+          required: true

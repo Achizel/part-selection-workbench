@@ -1,0 +1,11 @@
+.venv/
+sessions/
+__pycache__/
+selftest_*/
+*.zip
+*.tmp
+test_results.json
+ui_test_results.json
+verification.json
+.env
+.env.*
